@@ -1,0 +1,23 @@
+{
+  "repo": "stellar-data-recovery-pro",
+  "product": "Stellar Data Recovery",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "stellar-data-recovery",
+    "stellar-data-recovery-pro",
+    "file-recovery",
+    "partition-recovery",
+    "lost-data",
+    "drive-imaging",
+    "windows-utility"
+  ],
+  "site": "mylunora.art",
+  "product_title": "Stellar Data Recovery Pro Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
